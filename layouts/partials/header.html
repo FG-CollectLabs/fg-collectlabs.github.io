@@ -1,0 +1,14 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="/" class="site-logo">
+      <span class="logo-mark">FG</span>
+      <span class="logo-text">CollectLabs</span>
+    </a>
+    <nav class="site-nav">
+      {{ range site.Menus.main }}
+      <a href="{{ .URL }}" class="nav-link{{ if $.IsHome }} {{ if eq .Name "Projects" }}active{{ end }}{{ end }}">{{ .Name }}</a>
+      {{ end }}
+      <a href="{{ site.Params.org_url }}" target="_blank" class="nav-link nav-link--github">GitHub ↗</a>
+    </nav>
+  </div>
+</header>

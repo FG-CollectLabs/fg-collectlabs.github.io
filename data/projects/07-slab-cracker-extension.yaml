@@ -1,0 +1,17 @@
+name: "slab-cracker-extension"
+description: "Chrome MV3 companion extension for slab-cracker-frontend. Enables right-click image capture, region overlay, and PSA/CGC cert scan fetching around CORS restrictions."
+group: "card-tools"
+status: "active"
+repo: "https://github.com/FG-CollectLabs/slab-cracker-extension"
+live_url: ""
+docs_url: ""
+tech:
+  - Chrome MV3
+  - TypeScript
+  - Tesseract.js
+services:
+  - "Context menu image capture"
+  - "captureVisibleTab region overlay"
+  - "PSA/CGC cert scraper"
+  - "postMessage bridge to frontend"
+weight: 70

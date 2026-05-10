@@ -1,0 +1,18 @@
+name: "market-tracker-backend"
+description: "OLTP API serving TCG market price data. Manages product catalog, weekly aggregate snapshots, and graded-card pricing across marketplaces."
+group: "market-intelligence"
+status: "scaffolding"
+repo: "https://github.com/FG-CollectLabs/market-tracker-backend"
+live_url: ""
+docs_url: ""
+tech:
+  - Go
+  - PostgreSQL
+  - BigQuery
+  - GCS
+  - OpenAPI
+services:
+  - "HTTP API (read + admin endpoints)"
+  - "Weekly BigQuery sync job"
+  - "Weekly GCS export job"
+weight: 10

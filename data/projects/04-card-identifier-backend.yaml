@@ -1,0 +1,19 @@
+name: "card-identifier-backend"
+description: "Go API that identifies TCG card images via pHash matching with OCR fallback. Returns metadata and live pricing from TCGPlayer, ManaPool, and eBay."
+group: "card-tools"
+status: "active"
+repo: "https://github.com/FG-CollectLabs/card-identifier-backend"
+live_url: ""
+docs_url: ""
+tech:
+  - Go
+  - PostgreSQL
+  - pHash
+  - OCR
+  - Docker
+services:
+  - "pHash index ingestion from TCGPlayer"
+  - "Image identification pipeline"
+  - "Live pricing endpoints (TCGPlayer, ManaPool, eBay)"
+  - "Scan history management"
+weight: 40

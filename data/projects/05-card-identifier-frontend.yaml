@@ -1,0 +1,17 @@
+name: "card-identifier-frontend"
+description: "Bulk card scanning UI. Drag-and-drop images, review pHash/OCR matches by confidence tier, set condition/treatment, and export eBay File Exchange CSV."
+group: "card-tools"
+status: "active"
+repo: "https://github.com/FG-CollectLabs/card-identifier-frontend"
+live_url: ""
+docs_url: ""
+tech:
+  - Vite
+  - TypeScript
+  - localStorage
+services:
+  - "Scanning session management"
+  - "High / medium / no-confidence match review flows"
+  - "Treatment toggle (regular, foil, extended art)"
+  - "eBay CSV export"
+weight: 50

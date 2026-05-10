@@ -1,0 +1,24 @@
+<div class="project-card">
+  <div class="card-header">
+    <h3 class="card-title">{{ .name }}</h3>
+    <span class="status-badge status-{{ .status }}">{{ .status }}</span>
+  </div>
+  <p class="card-description">{{ .description }}</p>
+  {{ if .services }}
+  <ul class="service-list">
+    {{ range .services }}
+    <li>{{ . }}</li>
+    {{ end }}
+  </ul>
+  {{ end }}
+  <div class="tech-tags">
+    {{ range .tech }}
+    <span class="tag">{{ . }}</span>
+    {{ end }}
+  </div>
+  <div class="card-links">
+    {{ if .repo }}<a href="{{ .repo }}" target="_blank" class="link-btn">Repo ↗</a>{{ end }}
+    {{ if .live_url }}<a href="{{ .live_url }}" target="_blank" class="link-btn link-btn--primary">Live ↗</a>{{ end }}
+    {{ if .docs_url }}<a href="{{ .docs_url }}" target="_blank" class="link-btn">Docs ↗</a>{{ end }}
+  </div>
+</div>

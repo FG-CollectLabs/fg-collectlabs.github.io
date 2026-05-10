@@ -1,0 +1,20 @@
+name: "sellthrough-analyzer"
+description: "Batch pipeline tracking sealed TCG product metrics across marketplaces. Produces time-series sell-through data for market-tracker-backend."
+group: "market-intelligence"
+status: "scaffolding"
+repo: "https://github.com/FG-CollectLabs/sellthrough-analyzer"
+live_url: ""
+docs_url: ""
+tech:
+  - Python
+  - Polars
+  - DuckDB
+  - BigQuery
+  - GitHub Actions
+services:
+  - "TCGPlayer + eBay data source adapters"
+  - "Phantom & fake listing detection"
+  - "Sell-through metrics engine"
+  - "Hive-partitioned parquet storage"
+  - "Weekly GitHub Actions cron"
+weight: 20

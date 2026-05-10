@@ -1,0 +1,17 @@
+name: "slab-cracker-frontend"
+description: "Browser-based card centering measurement tool. Draw slab and art frame boxes on an uploaded image to calculate centering ratios and PSA grade ceiling."
+group: "card-tools"
+status: "active"
+repo: "https://github.com/FG-CollectLabs/slab-cracker-frontend"
+live_url: ""
+docs_url: ""
+tech:
+  - Vite
+  - TypeScript
+  - HTML5 Canvas
+  - localStorage
+services:
+  - "Canvas-based slab/art frame measurement"
+  - "Centering ratio + grade ceiling calculation"
+  - "Session persistence via localStorage"
+weight: 60

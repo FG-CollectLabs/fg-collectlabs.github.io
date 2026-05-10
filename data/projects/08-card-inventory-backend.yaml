@@ -1,0 +1,21 @@
+name: "card-inventory-backend"
+description: "Multi-tenant SaaS API for TCG card inventory management. Tracks chaos-sort locations, acquisitions, sales, transformations, and marketplace listings."
+group: "inventory"
+status: "scaffolding"
+repo: "https://github.com/FG-CollectLabs/card-inventory-backend"
+live_url: ""
+docs_url: ""
+tech:
+  - Go
+  - PostgreSQL
+  - BigQuery
+  - sqlc
+  - pgx
+  - goose
+services:
+  - "Multi-tenant HTTP API"
+  - "Row-level security (Postgres RLS)"
+  - "Org / user / membership management"
+  - "Inventory items, locations, acquisitions"
+  - "Transformations (grading, cracks, seal breaks)"
+weight: 80

@@ -1,0 +1,16 @@
+name: "fg-image-host"
+description: "Lightweight Go image hosting service backed by GCS. Accepts uploads and serves scan/listing images for card-identifier and card-inventory workflows."
+group: "infrastructure"
+status: "active"
+repo: "https://github.com/FG-CollectLabs/fg-image-host"
+live_url: ""
+docs_url: ""
+tech:
+  - Go
+  - GCS
+  - Docker
+services:
+  - "Image upload API"
+  - "GCS-backed storage"
+  - "Cleanup worker"
+weight: 100

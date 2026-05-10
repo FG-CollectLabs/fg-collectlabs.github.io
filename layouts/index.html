@@ -1,0 +1,71 @@
+{{ define "main" }}
+
+{{/* Build sorted project slice */}}
+{{ $allProjects := slice }}
+{{ range site.Data.projects }}
+  {{ $allProjects = $allProjects | append . }}
+{{ end }}
+{{ $allProjects = sort $allProjects "weight" }}
+
+{{/* Compute stats */}}
+{{ $total := len $allProjects }}
+{{ $deployed := 0 }}
+{{ $active := 0 }}
+{{ $scaffolding := 0 }}
+{{ $planning := 0 }}
+{{ range $allProjects }}
+  {{ if eq .status "deployed" }}{{ $deployed = add $deployed 1 }}{{ end }}
+  {{ if eq .status "active" }}{{ $active = add $active 1 }}{{ end }}
+  {{ if eq .status "scaffolding" }}{{ $scaffolding = add $scaffolding 1 }}{{ end }}
+  {{ if eq .status "planning" }}{{ $planning = add $planning 1 }}{{ end }}
+{{ end }}
+
+<section class="hero">
+  <h1 class="hero-title">FG-CollectLabs</h1>
+  <p class="hero-sub">TCG analytics, inventory, and tooling services</p>
+  <div class="stat-row">
+    <div class="stat"><span class="stat-num">{{ $total }}</span><span class="stat-label">projects</span></div>
+    <div class="stat stat--active"><span class="stat-num">{{ $active }}</span><span class="stat-label">active</span></div>
+    <div class="stat stat--scaffolding"><span class="stat-num">{{ $scaffolding }}</span><span class="stat-label">scaffolding</span></div>
+    <div class="stat stat--planning"><span class="stat-num">{{ $planning }}</span><span class="stat-label">planning</span></div>
+  </div>
+</section>
+
+<section class="flow-section">
+  <h2 class="section-title">Data Flow</h2>
+  <div class="mermaid">
+graph LR
+    SA[sellthrough-analyzer] --> MTB[market-tracker-backend]
+    MTB --> EVC[ev-calculator]
+    MTB --> CIB[card-inventory-backend]
+    IH[fg-image-host] --> CIDB[card-identifier-backend]
+    CIDF[card-identifier-frontend] --> CIDB
+    CIDB --> CIB
+    SLF[slab-cracker-frontend] <--> SLE[slab-cracker-extension]
+  </div>
+  <a href="/architecture/" class="flow-link">Full architecture diagram →</a>
+</section>
+
+{{ range site.Params.groups }}
+  {{ $group := . }}
+  {{ $groupProjects := slice }}
+  {{ range $allProjects }}
+    {{ if eq .group $group.id }}
+      {{ $groupProjects = $groupProjects | append . }}
+    {{ end }}
+  {{ end }}
+  {{ if gt (len $groupProjects) 0 }}
+  <section class="project-group">
+    <h2 class="group-header">
+      <span class="group-icon">{{ $group.icon }}</span>{{ $group.label }}
+    </h2>
+    <div class="project-grid">
+      {{ range $groupProjects }}
+        {{ partial "project-card.html" . }}
+      {{ end }}
+    </div>
+  </section>
+  {{ end }}
+{{ end }}
+
+{{ end }}

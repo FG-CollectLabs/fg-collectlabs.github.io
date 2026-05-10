@@ -1,0 +1,18 @@
+name: "fg-collectlabs-infra"
+description: "Central Terraform repo for shared cloud resources: GCS buckets, BigQuery datasets, IAM service accounts, and Proxmox provisioning checklists."
+group: "infrastructure"
+status: "scaffolding"
+repo: "https://github.com/FG-CollectLabs/fg-collectlabs-infra"
+live_url: ""
+docs_url: ""
+tech:
+  - Terraform
+  - GCS
+  - BigQuery
+  - Proxmox
+services:
+  - "GCS bucket provisioning"
+  - "BigQuery dataset provisioning"
+  - "IAM service account management"
+  - "Proxmox LXC provisioning checklist"
+weight: 110

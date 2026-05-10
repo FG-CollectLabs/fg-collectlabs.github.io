@@ -1,0 +1,42 @@
+baseURL = "https://fg-collectlabs.github.io/"
+languageCode = "en-us"
+title = "FG-CollectLabs"
+
+[params]
+  description = "TCG analytics, inventory, and tooling services"
+  org_url = "https://github.com/FG-CollectLabs"
+
+[[params.groups]]
+  id = "market-intelligence"
+  label = "Market Intelligence"
+  icon = "📈"
+
+[[params.groups]]
+  id = "card-tools"
+  label = "Card Tools"
+  icon = "🃏"
+
+[[params.groups]]
+  id = "inventory"
+  label = "Inventory"
+  icon = "📦"
+
+[[params.groups]]
+  id = "research"
+  label = "Research & Analysis"
+  icon = "🔬"
+
+[[params.groups]]
+  id = "infrastructure"
+  label = "Infrastructure"
+  icon = "⚙️"
+
+[[menus.main]]
+  name = "Projects"
+  url = "/"
+  weight = 1
+
+[[menus.main]]
+  name = "Architecture"
+  url = "/architecture/"
+  weight = 2

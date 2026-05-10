@@ -1,0 +1,20 @@
+name: "ws-set-analysis"
+description: "Agent-driven Weiss Schwarz preorder investment analysis. Synthesizes IP strength, JP set data, and EN historical performance into buy/wait recommendations."
+group: "research"
+status: "planning"
+repo: "https://github.com/FG-CollectLabs/ws-set-analysis"
+live_url: ""
+docs_url: ""
+tech:
+  - Python
+  - Claude API
+  - MCP
+  - Hugo
+  - GitHub Pages
+services:
+  - "Analysis agent orchestration"
+  - "MCP server: Jikan (MyAnimeList)"
+  - "MCP server: Yuyutei (JP prices)"
+  - "MCP server: WS EN prices"
+  - "Hugo static blog for generated posts"
+weight: 90
