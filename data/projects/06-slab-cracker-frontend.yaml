@@ -3,7 +3,7 @@ description: "Browser-based card centering measurement tool. Draw slab and art f
 group: "card-tools"
 status: "active"
 repo: "https://github.com/FG-CollectLabs/slab-cracker-frontend"
-live_url: ""
+live_url: "https://fg-collectlabs.github.io/slab-cracker-frontend/"
 docs_url: ""
 tech:
   - Vite

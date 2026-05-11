@@ -3,7 +3,7 @@ description: "Agent-driven Weiss Schwarz preorder investment analysis. Synthesiz
 group: "research"
 status: "planning"
 repo: "https://github.com/FG-CollectLabs/ws-set-analysis"
-live_url: ""
+live_url: "https://fg-collectlabs.github.io/ws-set-analysis/"
 docs_url: ""
 tech:
   - Python
