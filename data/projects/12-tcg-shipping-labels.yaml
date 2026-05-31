@@ -1,0 +1,18 @@
+name: "tcg-shipping-labels"
+description: "4×6 shipping label maker for TCG order fulfillment. Import orders from TCGPlayer CSV, paste text, or Manapool PDF — generates print-ready labels. Pure client-side, no backend."
+group: "card-tools"
+status: "active"
+repo: "https://github.com/FG-CollectLabs/tcg-shipping-labels"
+live_url: "https://fg-collectlabs.github.io/tcg-shipping-labels/"
+docs_url: ""
+tech:
+  - Vite
+  - React
+  - TypeScript
+  - GitHub Pages
+services:
+  - "TCGPlayer CSV import"
+  - "Manapool PDF import"
+  - "Paste text import"
+  - "Print-ready 4×6 label generation"
+weight: 75
